@@ -5,7 +5,7 @@
 Из папки `task_1` в активированном окружении Python выполните
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install -r ../requirements.txt
 python main.py
 ```
 

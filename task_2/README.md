@@ -17,7 +17,7 @@ $$
 В папке task_2 с активированным окружением Python выполните
 
 ~~~bash
-python -m pip install -r requirements.txt
+python -m pip install -r ../requirements.txt
 python main.py
 ~~~
 
